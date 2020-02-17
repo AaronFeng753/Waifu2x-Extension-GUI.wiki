@@ -3,5 +3,5 @@
 ### [English Catalog](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/English-Catalog)
 ---
 ### 欢迎使用 Waifu2x-Extension-GUI Wiki！
-### 基于 v0.37-beta 版本编写
+### 基于 [v0.37-beta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v0.37-beta) 版本编写
 ### [中文目录](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E4%B8%AD%E6%96%87%E7%9B%AE%E5%BD%95)
