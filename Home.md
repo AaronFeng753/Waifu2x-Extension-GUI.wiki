@@ -1,4 +1,4 @@
-### Welcome to the Waifu2x-Extension-GUI wiki!
+### Welcome to the Waifu2x-Extension-GUI Wiki!
 
 ### [English Catalog](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/English-Catalog)
 ---
