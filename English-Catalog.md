@@ -1,1 +1,1 @@
-.
+Sorry, the English version of the Wiki has not been written yet, please be patient.
