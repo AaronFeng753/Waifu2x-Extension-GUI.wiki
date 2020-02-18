@@ -10,7 +10,7 @@ If it is still not compatible, please uninstall and reinstall the graphics drive
 Reinstall the software, if it is still not compatible, buy a new computer.
 
 ## 3. Anime4k
-Follow this tutorial (in English): [Installation of the JDK and the JRE on Microsoft Windows Platforms] (https://docs.oracle.com/javase/10/install/installation-jdk-and-jre-microsoft-windows- platforms.htm)
+Follow this tutorial (in English): [Installation of the JDK and the JRE on Microsoft Windows Platforms](https://docs.oracle.com/javase/10/install/installation-jdk-and-jre-microsoft-windows- platforms.htm)
 
 If still not compatible, follow this tutorial to compile Anime4K (Java):
 
