@@ -3,41 +3,41 @@ Scale ratio: The maximum Scale ratio depends on the size of your PC's RAM and VR
 
 Denoise level: A higher Denoise level means that the image will be subjected to more aggressive noise reduction processing. Please note that when the image itself does not have much noise, if you apply aggressive noise reduction processing to the picture, the image will be blurred.
 
-![配置放大倍数与降噪等级](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/ScaleAndDenoiseSettings_cn.jpg)
+![ScaleAndDenoise_en](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/ScaleAndDenoise_en.jpg)
 
-## 配置图像样式(waifu2x-ncnn-vulkan)
-`请注意, 仅 waifu2x-ncnn-vulkan 支持切换图像样式, 其他引擎仅支持2D动漫样式.`
+## Configure image style(waifu2x-ncnn-vulkan)
+`Please note that only waifu2x-ncnn-vulkan supports switching image styles, other engines only support 2D anime image style`
 
-![配置图像样式](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/imageStyle_cn.jpg)
+![ConfigImageStyle_en](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/ConfigImageStyle_en.jpg)
 
-本软件支持两种图像样式 : 2D动漫 和 3D写实, 您可以根据图像内容来决定使用哪个图像样式.
+There are two image style : `2D Anime` and `3D Real-life`, you can choose the appropriate image style based on the type of image you want to process.
 
-举个例子, 当你要处理如下图所示的图片时, 您需要选择 2D动漫 图像样式
+For example, if you want to process the image (anime) as shown below, you can switch the image style to `2D Anime`.
 
-#### 2D动漫图片:
+#### 2D Anime image:
 
-![2D动漫图片](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/2d_anime_image.jpg)
+![2d_anime](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/2d_anime_image.jpg)
 
-但是, 当您想处理下面两种图片时, 我们建议您使用 3D写实 图像样式.
+However, when you want to process two kinds of images as shown below, we recommend that you switch the image style to `3D Real-life`.
 
-#### 3D图片:
+#### 3D image:
 
-![3D图片](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/3D_image.jpg)
+![3D_image](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/3D_image.jpg)
 
-#### 现实生活图片:
+#### Real-life image:
 
-![现实生活图片](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/Real-life_image.jpg)
+![Real-life](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/Real-life_image.jpg)
 
-## 开始处理文件 与 查看放大进度
-添加文件与配置好参数后, 即可点击软件界面底部的 开始 以开始处理列表内的所有文件了.处理途中您可以随时点击 停止 以中断处理.
+## Start processing files and view progress
+After adding files and configuring parameters, you can click `Start` at the bottom of the software interface to start processing all files in the list. You can click `Stop` at any time during the processing to interrupt processing.
 
-处理进度也将在软件界面底部显示.
+Processing progress will also be displayed at the bottom of the software interface.
 
-![查看放大进度](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/StratAndProgress_cn.jpg)
+![StartAndViewProgress_en](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/StartAndViewProgress_en.jpg)
 
-## 修改块大小(当使用waifu2x-ncnn-vulkan引擎出错时)
-当您的显存较小时, 使用waifu2x-ncnn-vulkan引擎会因为默认块大小过大而导致处理文件失败.
+## Modify Tile size (when using waifu2x-ncnn-vulkan engine error)
+When your VRAM is small, using the waifu2x-ncnn-vulkan engine will fail to process files because the default Tile size is too large for your GPU.
 
-您可以尝试修改块大小到更小的值(例如 150, 100, 50)以避免显存不足.
+You can try to modify the Tile size to a smaller value (for example, 150, 100, 50) to avoid insufficient VRAM error.
 
-![修改块大小](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/changeTileSize_cn.jpg)
+![ChangeTileSize_en](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/ChangeTileSize_en.jpg)
