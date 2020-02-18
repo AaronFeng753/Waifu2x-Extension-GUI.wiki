@@ -3,7 +3,7 @@
 2. [Add files](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Add-files)
 3. [Configure parameters and start processing files](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Configure-parameters-and-start-processing-files)
 # Advanced
-1. Detailed explanation of some functions
+1. [Detailed explanation of some functions](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Detailed-explanation-of-some-functions)
 2. Configure number of threads and tile size
 3. Fix engine compatibility issues
 4. Q&A
