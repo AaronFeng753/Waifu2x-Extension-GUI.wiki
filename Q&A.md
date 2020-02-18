@@ -26,10 +26,10 @@ Indeed, my algorithm is not well written, it is really not accurate, unless you 
 Open the additional settings, and change the aspect ratio setting to Keep aspect ratio or Keep aspect ratio (expanded).
 
 ## Software fonts are not displayed properly?
-If you have enabled custom scaling for Windows and found that the software fonts are not displayed properly, you can try to modify the font size in the additional settings and restart the software
+If you have enabled custom scaling for Windows and found that the fonts of this software are not displayed properly, you can try to modify the font size in the additional settings then restart the software.
 
-! [Adjust font size] (https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/ChangeGlobalFontSize_cn.jpg)
+![GlobalFontSize_en](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/GlobalFontSize_en.jpg)
 
-If the software font is too big or too small and you ca n’t see it at all, please close the software first, and then open the software installation directory / waifu2x-extension-gui / settings.ini
+If the software font is too large or too small that you can't see it at all, please close the software first, and then open the `software installation directory / waifu2x-extension-gui / settings.ini`
 
-Find the item `GlobalFontSize = xx`, modify the value after` GlobalFontSize = `, you can modify the global font size, and it will take effect after opening the software.
+Find the `GlobalFontSize = xx`, by modify the value after` GlobalFontSize = `, you can modify the global font size, and it will take effect after opening the software.
