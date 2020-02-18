@@ -1,1 +1,9 @@
-Sorry, the English version of the Wiki has not been written yet, please be patient.
+# Getting Started
+1. Initial configuration
+2. Add files
+3. Configure parameters and start processing files
+# Advanced
+1. Detailed explanation of some functions
+2. Configure number of threads and tile size
+3. Fix engine compatibility issues
+4. Q&A
