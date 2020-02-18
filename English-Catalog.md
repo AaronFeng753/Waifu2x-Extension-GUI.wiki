@@ -1,7 +1,7 @@
 # Getting Started
 1. [Initial configuration](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Initial-configuration)
 2. [Add files](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Add-files)
-3. Configure parameters and start processing files
+3. [Configure parameters and start processing files](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Configure-parameters-and-start-processing-files)
 # Advanced
 1. Detailed explanation of some functions
 2. Configure number of threads and tile size
