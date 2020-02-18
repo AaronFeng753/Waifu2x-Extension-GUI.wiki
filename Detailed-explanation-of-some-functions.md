@@ -1,0 +1,36 @@
+## Custom resolution
+Enter the resolution value, select a file in the file list, and click Apply to set the custom resolution value of the specified file. Select the file and click Cancel to cancel the custom resolution setting of the specified file.
+
+![Custom resolution](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/CustomRes_cn.jpg)
+
+Within additional settings, you can set a custom resolution aspect ratio strategy
+
+![Aspect Ratio Settings](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/aspectRatioStrategy_settings_cn.jpg)
+
+![Aspect ratio strategy](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/aspectRatioStrategy_cn.jpg)
+
+## Save the picture as ".jpg"
+The software saves the picture as ".png" by default, which takes up a lot of space. If you do not have high requirements for the picture quality, it is recommended that you save the picture as .jpg.
+
+If your storage space is not sufficient, we also recommend that you enable compression ".jpg" at the same time, the loss of picture quality is small, but it can save a lot of storage space.
+
+At the same time, you can adjust the compressed ".jpg" image quality in additional settings to reduce or increase the compression of .jpg. (The smaller the value, the worse the image quality after compression. It is recommended to use the default value)
+
+## Optimize ".gif"
+Call Gifsicle to optimize -O1 level of GIF (only the changed part of the image is stored), the loss of image quality is small, but it can save a lot of space, it is recommended to enable it.
+
+## GPU ID (waifu2x-ncnn-vulkan)
+Set waifu2x-ncnn-vulkan to use that GPU for calculation. It is recommended to use the default value auto (automatic detection).
+
+But if you have multiple graphics cards and you want to specify the graphics card yourself, please click "Query Available GPU ID" first, the software will automatically detect which GPUs are available and import the list, and then you can specify the GPU to perform the calculation.
+
+![GPU ID](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/GPU_ID_cn.jpg)
+
+## File extension
+When you find that the file format you want to work with cannot be added to the file list, you can add the file extension yourself in the additional settings.
+
+Each extension needs to be separated by ":".
+
+(There is no guarantee that the file format you add will be processed successfully)
+
+![Add file extension by yourself](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/AddFileExt_cn.jpg)
