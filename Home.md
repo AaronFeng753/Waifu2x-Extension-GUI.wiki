@@ -1,5 +1,5 @@
 ### Welcome to the Waifu2x-Extension-GUI Wiki!
-
+### Based on [v0.37-beta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v0.37-beta)
 ### [English Catalog](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/English-Catalog)
 ---
 ### 欢迎阅读 Waifu2x-Extension-GUI 使用说明！
