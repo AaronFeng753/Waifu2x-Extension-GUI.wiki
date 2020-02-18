@@ -25,7 +25,7 @@ Indeed, my algorithm is not well written, it is really not accurate, unless you 
 ## The aspect ratio of the image generated after custom resolution is incorrect?
 Open the additional settings, and change the aspect ratio setting to Keep aspect ratio or Keep aspect ratio (expanded).
 
-## Software fonts are not displayed properly and nothing is clear?
+## Software fonts are not displayed properly?
 If you have enabled custom scaling for Windows and found that the software fonts are not displayed properly, you can try to modify the font size in the additional settings and restart the software
 
 ! [Adjust font size] (https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/ChangeGlobalFontSize_cn.jpg)
