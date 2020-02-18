@@ -1,6 +1,6 @@
 # Getting Started
 1. [Initial configuration](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Initial-configuration)
-2. Add files
+2. [Add files](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Add-files)
 3. Configure parameters and start processing files
 # Advanced
 1. Detailed explanation of some functions
