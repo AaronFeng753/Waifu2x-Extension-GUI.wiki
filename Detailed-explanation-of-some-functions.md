@@ -1,13 +1,13 @@
 ## Custom resolution
 Enter the resolution value, select a file in the file list, and click `Apply` to set the custom resolution value of the specified file. Select the file and click `Cancel` to cancel the custom resolution setting of the specified file.
 
-![Custom resolution](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/CustomRes_cn.jpg)
+![Custom resolution](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/CustRes_settings_en.jpg)
 
 Within additional settings, you can switch the aspect ratio strategy for custom resolution.
 
-![Aspect Ratio Settings](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/aspectRatioStrategy_settings_cn.jpg)
+![Aspect Ratio Settings](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/AspectRatio_en.jpg)
 
-![Aspect ratio strategy](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/aspectRatioStrategy_cn.jpg)
+![Aspect ratio strategy](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/AspectRatioStrategy_en.jpg)
 
 ## Save the imgae as ".jpg"
 The software saves the picture as ".png" by default, which takes up a lot of space. If you do not have high requirements for the picture quality, it is recommended to enable `Save as ".jpg"`.
@@ -24,7 +24,7 @@ Set waifu2x-ncnn-vulkan to use the specified GPU for calculation. It is recommen
 
 But if you have multiple graphics cards and you want to specify the graphics card yourself, please click "Detect Available GPU ID" first, the software will automatically detect which GPUs are available and import the list, and then you can specify the GPU to perform the calculation.
 
-![GPU ID](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/GPU_ID_cn.jpg)
+![GPU ID](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/GPU_ID_en.jpg)
 
 ## File extension
 When you find that the file format you want to work with cannot be added to the file list, you can add the file extension yourself in the additional settings.
@@ -33,4 +33,4 @@ Each extension needs to be separated by ":"
 
 (There is no guarantee that the file format you add will be processed successfully)
 
-![Add file extension by yourself](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/AddFileExt_cn.jpg)
+![Add file extension by yourself](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/AddExt_en.jpg)
