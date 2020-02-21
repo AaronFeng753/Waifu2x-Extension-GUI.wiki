@@ -1,2 +1,2 @@
-测试测试
-![donate_new](/donate_new.jpg)
+欢迎捐赠
+![donate_new](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/donate_new.jpg)
