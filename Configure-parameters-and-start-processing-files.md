@@ -6,7 +6,7 @@ Denoise level: A higher Denoise level means that the image will be subjected to 
 ![ScaleAndDenoise_en](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/ScaleAndDenoise_en.jpg)
 
 ## Configure image style(waifu2x-ncnn-vulkan)
-`Please note that only waifu2x-ncnn-vulkan supports switching image styles, other engines only support 2D anime image style`
+`Please note that only waifu2x-ncnn-vulkan supports switching image styles, SRMD-NCNN-Vulkan supports all styles of images without switching image style, other engines only support 2D anime image style`
 
 ![ConfigImageStyle_en](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/ConfigImageStyle_en.jpg)
 
