@@ -2,6 +2,8 @@
 ### Based on [v0.37-beta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v0.37-beta)
 ![lr](https://img.shields.io/github/v/release/AaronFeng753/Waifu2x-Extension-GUI?include_prereleases&label=Latest%20release)
 ### [English Catalog](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/English-Catalog)
+`Not updated for a long time and may contain errors.`
+
 ---
 ### 欢迎阅读 Waifu2x-Extension-GUI 使用说明！
 ### 基于 [v1.01](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v0.53-beta) 版本编写
