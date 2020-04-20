@@ -1,3 +1,8 @@
+## Drag and Drop is not working?
+1. You start the program with administration permission
+2. The software is processing files right now
+3. You installed the software in some special folders under the C drive. The software must obtain administrator permission to run normally, but the administrator permission will prevent Drag and Drop from working properly.
+
 ## Where are the generated files?
 The generated file will be saved in the same directory as the source file.
 
