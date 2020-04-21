@@ -1,4 +1,4 @@
-## 1. waifu2x-ncnn-vulkan
+## 1. waifu2x-ncnn-vulkan(and SRMD-ncnn-Vulkan)
 First, try to update your graphics card driver. For the specific update method, please google it. After updating the graphics card driver, open the graphics card driver to see if the current driver supports vulkan (that is, see if can you check the vulkan Driver version and vulkan API version).
 
 If the current driver supports vulkan but still can't use waifu2x-ncnn-vulkan normally, then manually download the latest version of the beta driver and install it (my own AMD graphics card can only use waifu2x-ncnn-vulkan after installing the beta driver). And then test again to see if your PC is compatible with waifu2x-ncnn-vulkan.
