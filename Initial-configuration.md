@@ -1,3 +1,4 @@
+# ⚠ Warning: The English version of the Waifu2x-Extension-GUI Wiki has not been updated for a long time, and may contain some errors. ⚠
 ### 1. Compatibility test
 We recommend that you run a compatibility test when running this software for the first time so that you can know which engines your PC is compatible with and make adjustments accordingly.
 
