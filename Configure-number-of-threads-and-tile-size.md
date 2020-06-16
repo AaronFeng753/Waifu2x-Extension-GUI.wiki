@@ -1,3 +1,4 @@
+# ⚠ Warning: The English version of the Waifu2x-Extension-GUI Wiki has not been updated for a long time, and may contain some errors. ⚠
 ## Number of threads
 The number of threads will determine how many engine threads will be opened when the software is processing multiple files.
 
