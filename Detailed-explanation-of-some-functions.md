@@ -1,3 +1,4 @@
+# ⚠ Warning: The English version of the Waifu2x-Extension-GUI Wiki has not been updated for a long time, and may contain some errors. ⚠
 ## Custom resolution
 Enter the resolution value, select a file in the file list, and click `Apply` to set the custom resolution value of the specified file. Select the file and click `Cancel` to cancel the custom resolution setting of the specified file.
 
