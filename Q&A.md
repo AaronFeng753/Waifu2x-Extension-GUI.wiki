@@ -1,3 +1,4 @@
+# ⚠ Warning: The English version of the Waifu2x-Extension-GUI Wiki has not been updated for a long time, and may contain some errors. ⚠
 ## Drag and Drop is not working?
 1. You start the program with administration permission
 2. The software is processing files right now
