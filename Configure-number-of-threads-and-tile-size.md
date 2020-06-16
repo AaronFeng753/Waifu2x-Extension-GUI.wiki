@@ -1,4 +1,3 @@
-#### `The configuration of the tile size only takes effect when you use the waifu2x-ncnn-vulkan engine`
 ## Number of threads
 The number of threads will determine how many engine threads will be opened when the software is processing multiple files.
 
