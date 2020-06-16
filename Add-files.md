@@ -1,3 +1,4 @@
+# ⚠ Warning: The English version of the Waifu2x-Extension-GUI Wiki has not been updated for a long time, and may contain some errors. ⚠
 ## You can add files and folders to the software's file list in three ways:
 ### 1. Drag and drop files (or folders)
 Drag the file (or folder) into the software window and release the mouse key.
