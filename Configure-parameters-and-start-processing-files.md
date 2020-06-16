@@ -1,3 +1,4 @@
+# ⚠ Warning: The English version of the Waifu2x-Extension-GUI Wiki has not been updated for a long time, and may contain some errors. ⚠
 ## Configure `Scale ratio` and `Denoise level`
 Scale ratio: The maximum Scale ratio depends on the size of your PC's RAM and VRAM. If the Scale ratio exceeds the value that your PC configuration can withstand, the software will crash.
 
