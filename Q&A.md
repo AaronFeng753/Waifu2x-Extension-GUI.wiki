@@ -3,7 +3,7 @@
 
 This is a `free & open-source` software, meanwhile Topaz Video Enhance AI & Gigapixel AI together costs 300 USD.
 
-Therefore, if you think a `free & open-source software` should be much better then a `300 USD` paid software, why don't you build one right now? Or else keep your mouth shut.
+Therefore, if you think a `free & open-source software` should be much better then a `300 USD` paid software, why don't you build one right now(and don't forget to make it `free & open-source`)? Or else keep your mouth shut.
 
 ## Drag and Drop is not working?
 1. You start the program with administration permission
