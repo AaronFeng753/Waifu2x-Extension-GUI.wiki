@@ -1,11 +1,21 @@
-# ⚠ Warning: The English version of the Waifu2x-Extension-GUI Wiki has not been updated for a long time, and may contain some errors. ⚠
-## 1. waifu2x-ncnn-vulkan(and SRMD-ncnn-Vulkan)
-First, try to update your graphics card driver. For the specific update method, please google it. After updating the graphics card driver, open the graphics card driver to see if the current driver supports vulkan (that is, see if can you check the vulkan Driver version and vulkan API version).
+## 1. NCNN-Vulkan series engine
+First, try to update your graphics card driver, please check the specific update method. After updating the graphics card driver, open the graphics card driver and check whether the current driver supports vulkan (that is, whether you can view vulkan Driver version and vulkan API version).
 
-If the current driver supports vulkan but still can't use waifu2x-ncnn-vulkan normally, then manually download the latest version of the beta driver and install it (my own AMD graphics card can only use waifu2x-ncnn-vulkan after installing the beta driver). And then test again to see if your PC is compatible with waifu2x-ncnn-vulkan.
+If the current driver supports vulkan but it still cannot be used normally, go to the official website to manually download the latest version of the beta driver and install it (my own AMD graphics card is only installed after the beta driver can be used normally), and then test again for compatibility with the ncnn-vulkan series engine.
 
-If it is still not compatible, please uninstall and reinstall the graphics driver and update the Windows. If it is still incompatible, please switch to other engines.
+If it is still not compatible, please uninstall and reinstall the graphics card driver and update the Windows system
+
+It is still not compatible, you can try to switch the version setting of the waifu2x-ncnn-vulkan engine (obviously, this setting is only useful for the waifu2x-ncnn-vulkan engine)
+
+If it still doesn't work, then replace the other engine.
+
+## 2. GPU & cuDNN mode of waiuf2x-caffe engine
+#### First of all, you need to have `NVIDIA` graphics card that supports CUDA`, Intel&AMD graphics card is definitely not supported.
+
+1. Install [NVIDIA CUDA] (https://developer.nvidia.com/cuda-zone), how to install it to search by myself, I don’t have an N card myself, and the test is done by someone else.
+
+2. Install [NVIDIA cuDNN](https://developer.nvidia.com/cudnn). (May not need this step because cuDNN is built into the latest version)
 
 
-## 2. waifu2x-converter & Anime4k
-Reinstall the software, if it is still not compatible, buy a new computer.
+## 3. waifu2x-converter & Anime4k
+Reinstall the software, if it is still not compatible, change to a new computer.
