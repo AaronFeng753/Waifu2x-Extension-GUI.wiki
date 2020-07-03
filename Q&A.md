@@ -35,6 +35,26 @@ Update the graphics card driver to the latest version. I have encountered this p
 2. The software is processing files right now
 3. You installed the software in some special folders under the C drive. The software must obtain administrator permission to run normally, but the administrator permission will prevent Drag and Drop from working properly.
 
+## Why the numbers in the software are garbled symbols?
+[➡ Click the link to view the answer] (https://github.com/AaronFeng753/Waifu2x-Extension-GUI/issues/15#issuecomment-588102768)
+
+## The quality (sound quality) of the output video is lost?
+[➡Click the link to view the answer](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E9%83%A8%E5%88%86%E5%8A%9F%E8%83%BD%E8%AF%A6%E8%A7%A3#%E8%A7%86%E9%A2%91%E8%87%AA%E5%AE%9A%E4%B9%89%E8%AE%BE%E7%BD%AE)
+
+## Cannot keep the transparent (alpha) channel of PNG images???
+Turn on automatic alpha channel detection in additional settings.
+
+And, the Anime4K engine does not support processing the Alpha channel (as long as he does not support it, all others support it), so it is useless to turn on automatic detection.It is recommended to use other engines to process pictures.
+
+## Cannot repeatedly process the completed file??
+[➡ Click the link to view the answer](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/issues/47#issuecomment-593093747)
+
+## Why when opening this program, closing one will cause the others to be closed?
+The software comes with multi-threaded adjustment, you don't need to open more. Forced shutdown is to prevent the program from staying in the background. If you firmly do not adjust the thread settings, you must open more, it is recommended to use other software.
+
+## Why has the CPU been full of graphics cards but no response?? Well, can I use the graphics card??
+When dealing with GIFs and videos, ffmpeg will be called to split the video and gif at the beginning. At this time, only the CPU will be used. Officially start to enlarge the noise reduction to use the graphics card.
+
 ## Where are the generated files?
 The generated file will be saved in the same directory as the source file.
 
