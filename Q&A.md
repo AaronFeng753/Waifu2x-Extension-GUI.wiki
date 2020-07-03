@@ -1,4 +1,4 @@
-## My graphics card is garbage and I want to use waifu2x, but it is too slow, what should I do?
+## My graphics card is OLD and I want to use waifu2x, but it is too slow, what should I do?
 ```
 Switch to Anime4k engine, enable [ACNet] algorithm of Anime4k engine, enable [HDN mode], enable [GPU mode].
 If it is still slow, you can enable [Quick Mode] (affects the image quality).
