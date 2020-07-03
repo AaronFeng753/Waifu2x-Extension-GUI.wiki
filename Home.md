@@ -1,7 +1,7 @@
 ### Welcome to the Waifu2x-Extension-GUI Wiki!
 
 ### [➡📖English Wiki⬅](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/English-Catalog)
-### Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.
+### ⚠⚠⚠Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.⚠⚠⚠
 
 ### Based on `v2.52.16`
 ![lr](https://img.shields.io/github/v/release/AaronFeng753/Waifu2x-Extension-GUI?include_prereleases&label=Latest%20release&style=flat-square)
