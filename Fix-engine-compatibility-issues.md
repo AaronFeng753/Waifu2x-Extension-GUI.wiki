@@ -12,7 +12,7 @@ If it still doesn't work, then replace the other engine.
 ## 2. GPU & cuDNN mode of waiuf2x-caffe engine
 #### First of all, you need to have `NVIDIA` graphics card that supports CUDA`, Intel&AMD graphics card is definitely not supported.
 
-1. Install [NVIDIA CUDA] (https://developer.nvidia.com/cuda-zone), how to install it to search by myself, I don’t have an N card myself, and the test is done by someone else.
+1. Install [NVIDIA CUDA](https://developer.nvidia.com/cuda-zone), how to install it to search by myself, I don’t have an N card myself, and the test is done by someone else.
 
 2. Install [NVIDIA cuDNN](https://developer.nvidia.com/cudnn). (May not need this step because cuDNN is built into the latest version)
 
