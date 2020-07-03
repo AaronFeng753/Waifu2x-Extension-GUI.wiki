@@ -1,4 +1,4 @@
-# ⚒Updating...🛠
+### Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.
 # ⭐Getting Started
 1. [🛠Initial configuration](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Initial-configuration)
 2. [📁Add files](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Add-files)
