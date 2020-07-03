@@ -87,6 +87,10 @@ If you have enabled custom scaling for Windows and found that the fonts of this 
 
 ![GlobalFontSize_en](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/GlobalFontSize_en.jpg)
 
-If the software font is too large or too small that you can't see it at all, please close the software first, and then open the `software installation directory / waifu2x-extension-gui / settings.ini`
+If the software font is too large or too small therefore you cannot see it at all, please close the software first, and then follow the steps below:
 
-Find the `GlobalFontSize = xx`, by modify the value after` GlobalFontSize = `, you can modify the global font size, and it will take effect after opening the software.
+```
+1. Open `software installation directory/waifu2x-extension-gui/settings.ini`
+2. Find the item `GlobalFontSize=xx` and modify the value behind `GlobalFontSize=` to modify the global font size.
+3. Find `CustFont_isEnabled=xxxx` and change it to `CustFont_isEnabled=true` to make the custom font settings take effect. Then start the software.
+```
