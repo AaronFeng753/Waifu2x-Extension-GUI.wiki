@@ -1,6 +1,6 @@
 # ⚠ Warning: The English version of the Waifu2x-Extension-GUI Wiki has not been updated for a long time, and may contain some errors. ⚠
 ## Topaz Video Enhance AI & Gigapixel AI is much better than this, why anyone need this?
-This is a `free & open-source` software, meanwhile Topaz Video Enhance AI & Gigapixel AI together costs 300 USD.
+This is a `free & open-source` software, meanwhile Topaz Video Enhance AI & Gigapixel AI together costs `300 USD`.
 
 ## Drag and Drop is not working?
 1. You start the program with administration permission
