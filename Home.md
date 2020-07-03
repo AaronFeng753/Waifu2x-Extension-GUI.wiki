@@ -12,4 +12,4 @@
 ### 基于 `v2.52.16` 版本编写
 ![lr_](https://img.shields.io/github/v/release/AaronFeng753/Waifu2x-Extension-GUI?include_prereleases&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&style=flat-square)
 
-#### 如果无法正常查看wiki内的图片, 请[使用法定信道进行国际联网](http://www.cac.gov.cn/1996-02/02/c_126468621.htm)后再刷新页面.
+#### 如果无法正常查看wiki内的图片, 请[使用邮电部国家公用电信网提供的国际出入口信道进行国际联网](http://www.cac.gov.cn/1996-02/02/c_126468621.htm)后再刷新页面.
