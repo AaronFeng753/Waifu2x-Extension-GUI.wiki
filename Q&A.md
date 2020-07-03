@@ -36,10 +36,10 @@ Update the graphics card driver to the latest version. I have encountered this p
 3. You installed the software in some special folders under the C drive. The software must obtain administrator permission to run normally, but the administrator permission will prevent Drag and Drop from working properly.
 
 ## Why the numbers in the software are garbled symbols?
-[➡ Click the link to view the answer] (https://github.com/AaronFeng753/Waifu2x-Extension-GUI/issues/15#issuecomment-588102768)
+[➡ Click the link to view the answer](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/issues/15#issuecomment-588102768)
 
 ## The quality (sound quality) of the output video is lost?
-[➡Click the link to view the answer](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E9%83%A8%E5%88%86%E5%8A%9F%E8%83%BD%E8%AF%A6%E8%A7%A3#%E8%A7%86%E9%A2%91%E8%87%AA%E5%AE%9A%E4%B9%89%E8%AE%BE%E7%BD%AE)
+[➡Click the link to view the answer](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Detailed-explanation-of-some-functions#video-custom-settings)
 
 ## Cannot keep the transparent (alpha) channel of PNG images???
 Turn on automatic alpha channel detection in additional settings.
