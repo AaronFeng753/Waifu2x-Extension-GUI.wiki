@@ -24,7 +24,7 @@ Only supports 2D anime: waifu2x-converter, Anime4k
 Only supports 3D realism: RealSR-ncnn-vulkan
 ```
 ## Detailed engine settings:
-#### Multi-graphics card settings are not explained in this article, click to read [➡Multi-graphics card settings wiki](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%A4% 9A%E6%98%BE%E5%8D%A1%E8%AE%BE%E5%AE%9A)
+#### Multi-graphics card settings are not explained in this article, click to read [➡Multi-graphics card settings wiki](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/Multi-GPU-settings)
 ### 1. Ncnn-vulkan series engine
 `Waifu2x-ncnn-vulkan, RealSR-ncnn-vulkan, SRMD-ncnn-vulkan`
 ```
