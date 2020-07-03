@@ -1,10 +1,11 @@
-# ⚠ Warning: The English version of the Waifu2x-Extension-GUI Wiki has not been updated for a long time, and may contain some errors. ⚠
 ## Custom resolution
 Enter the resolution value, select a file in the file list, and click `Apply` to set the custom resolution value of the specified file. Select the file and click `Cancel` to cancel the custom resolution setting of the specified file.
 
+If you want to apply the custom resolution setting to all the files at once, please tick `Apply to all` and then click the `Apply` button.
+
 ![Custom resolution](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/CustRes_settings_en.jpg)
 
-Within additional settings, you can switch the aspect ratio strategy for custom resolution.
+#### Within additional settings, you can switch the aspect ratio strategy for custom resolution.
 
 ![Aspect Ratio Settings](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/AspectRatio_en.jpg)
 
@@ -17,21 +18,72 @@ If your storage space is not sufficient, we also recommend that you enable `Comp
 
 At the same time, you can adjust the `compressed ".jpg" image quality` in additional settings to reduce or increase the compression of .jpg. (The smaller the value, the worse the image quality after compression. It is recommended to use the default value.)
 
+![SaveAsJPG](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/SaveAsJPG_EN.jpg)
+
 ## Optimize ".gif"
 Using Gifsicle to optimize GIF (Stores only the changed portion of each image), the loss of image quality is small, but it can save a lot of space, it is recommended to enable it.
 
-## GPU ID (waifu2x-ncnn-vulkan)
-Set waifu2x-ncnn-vulkan to use the specified GPU for calculation. It is recommended to use the default value `auto` (automatic detection).
+![OptimizeGIF](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/OptimizeGIF_EN.jpg)
 
-But if you have multiple graphics cards and you want to specify the graphics card yourself, please click "Detect Available GPU ID" first, the software will automatically detect which GPUs are available and import the list, and then you can specify the GPU to perform the calculation.
+## Specify GPU (or CPU)
+By default, the software will automatically select the GPU (or CPU, hereinafter referred to as the `processor`) for operation.
 
-![GPU ID](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/GPU_ID_en.jpg)
+But if you have multiple processor and you want to specify the processor for calculation, you can configure it manually.
 
-## File extension
-When you find that the file format you want to work with cannot be added to the file list, you can add the file extension yourself in the additional settings.
+1.NCNN-Vulkan series engines and Waifu2x-Converter
+
+Please click "Detect Available GPU ID" (or "Dump Processor List") on the current engine settings page, the software will automatically detect which Processor are available and import the list, and then you can specify the Processor to perform the operation .
+
+![GPU ID](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/GPU_ID_EN.jpg)
+
+2.Anime4k engine
+
+First check `Specify GPUs`, then click `List GPUs` to view the list of currently available GPUs. Finally, enter it in the specified format.
+
+![SpecifyGPU_Anime4k](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/SpecifyGPU_Anime4k_EN.jpg)
+
+3. Waifu2x-Caffe engine
+
+Just adjust the GPU ID settings directly.Because of the characteristics of the Waifu2x-Caffe engine, this software cannot provide you with a list of available GPUs, so you need to try it yourself.
+
+![GPU_ID_Waifu2xCaffe](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/GPU_ID_Waifu2xCaffe_EN.jpg)
+
+## Add file extensions
+When you find that the file format you want to process cannot be added to the file list, you can add the file extension yourself in the additional settings.
 
 Each extension needs to be separated by ":"
 
-(There is no guarantee that the file format you add will be processed successfully)
+```
+There is no guarantee that the file format you added will be successfully processed.
+However, if you encounter an unsupported picture format, you can try to enable [Pre-process image] and try again.
+```
 
-![Add file extension by yourself](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/AddExt_en.jpg)
+![AddExt_en](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/AddExt_en.jpg)
+
+## Video custom settings
+If you have a certain understanding of ffmpeg, and have high requirements for video quality, it is recommended that you enable video custom settings.
+
+In this way, you can replace the parameters automatically generated by the software with the parameters you configure to improve the picture quality.
+
+Regarding the code rate decoder ffmpeg and other content, please search and learn by yourself, not explained here.
+
+`Note: Enabling -vcodec copy is likely to result in the failure to split the video into frames normally, which in turn will result in the inability to process the video`
+
+![Video Custom Settings](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/CustomVideoSettings_EN.jpg)
+## Audio noise reduction (video)
+This software supports the use of built-in SoX to perform noise reduction on the audio in the video. The noise reduction function is disabled by default and requires you to manually enable it in additional settings.
+
+The larger the noise reduction level value, the higher the noise reduction intensity, which also means that more normal audio may be recognized as noise and removed. Please use this option with caution.
+
+![Audio Noise Reduction Custom Setting](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/VideoAudioDenoiseSettings_EN.jpg)
+
+## Segment video
+Processing video in segments can greatly save the hard disk space occupied by the video. The related setting options are located in the `Additional Settings`, which is enabled by default.
+
+When the segmentation processing is not enabled, the video will be completely split into frames and pictures, and then the software will process all the frames and then assemble it into a video. This will take up a lot of disk space.
+
+After `enable` segmentation processing, the software will only split out a frame of a video each time and process it, and finally assemble the video fragments to generate a complete video, which can `substantially save disk space`, but at the same time because of the need to Splitting the video multiple times, `will increase the time required to process the video`.
+
+The value of `Video Clip Duration` will determine how long a piece of video will be split by the software each time, which will determine how much disk space is occupied by the software each time. The larger the value of `Video Clip Duration`, the more disk space will be occupied many.
+
+![Segment processing video custom settings](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/VideoProcessVideoBySegmentSettings_EN.jpg)
