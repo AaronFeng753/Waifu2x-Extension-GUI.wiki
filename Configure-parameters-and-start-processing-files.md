@@ -48,6 +48,12 @@ Processing progress will also be displayed at the bottom of the software interfa
 
 ![StartAndViewProgress_en](https://raw.githubusercontent.com/AaronFeng753/Waifu2x-Extension-GUI/master/.github/Wiki/StartAndViewProgress_en.jpg)
 
+---
+
+### [➡🌟Advanced](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/English-Catalog#advanced)
+
+---
+
 ## Force retry
 In some cases, the Engine process can get stuck. When you find that the [Scale and denoise] progress has not changed for a long time, it is recommended that you perform a forced retry to remove the stuck. You can try using [Force Retry] to end the Engine process and restart it, and the entire [Scale and denoise] process will not be interrupted and will continue.
 
