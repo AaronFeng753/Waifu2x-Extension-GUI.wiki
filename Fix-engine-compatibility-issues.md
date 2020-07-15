@@ -18,4 +18,4 @@ If it still doesn't work, then replace the other engine.
 
 
 ## 3. waifu2x-converter & Anime4k
-Reinstall the software, if it is still not compatible, change to a new computer.
+Install or reinstall OpenCL runtime.
