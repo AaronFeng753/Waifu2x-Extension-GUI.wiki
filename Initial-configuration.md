@@ -1,3 +1,4 @@
+### ⚠⚠⚠Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.⚠⚠⚠
 ### 1. Compatibility test
 Compatibility tests will be automatically performed when the software is started for the first time, and after the test is completed, a window will pop up to let you choose whether you need the software to automatically configure the engine settings for you. The automatically configured engine settings may not be the optimal configuration, but in most cases Compatible with your PC, you can also manually adjust the configuration yourself later.
 ```
