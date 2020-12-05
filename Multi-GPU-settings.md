@@ -1,3 +1,4 @@
+### ⚠⚠⚠Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.⚠⚠⚠
 ## How does the multi-graphics of this software distribute load:
 ```
 Suppose you have enabled three graphics cards: A, B, C
