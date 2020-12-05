@@ -1,3 +1,4 @@
+### ⚠⚠⚠Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.⚠⚠⚠
 ## My graphics card is OLD and I want to use waifu2x, but it is too slow, what should I do?
 ```
 Switch to Anime4k engine, enable [ACNet] algorithm of Anime4k engine, enable [HDN mode], enable [GPU mode].
