@@ -1,3 +1,4 @@
+### ⚠⚠⚠Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.⚠⚠⚠
 ## Custom resolution
 Enter the resolution value, select a file in the file list, and click `Apply` to set the custom resolution value of the specified file. Select the file and click `Cancel` to cancel the custom resolution setting of the specified file.
 
