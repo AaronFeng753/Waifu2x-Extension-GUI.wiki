@@ -1,3 +1,4 @@
+### ⚠⚠⚠Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.⚠⚠⚠
 ## Engine comparison
 `The evaluation of the speed and image quality of each engine and algorithm in this article is only based on its running status on my computer and my subjective view, for reference only.`
 #### 1. Speed ​​(from fast to slow):
