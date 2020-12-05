@@ -1,3 +1,4 @@
+### ⚠⚠⚠Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.⚠⚠⚠
 #### `The block size configuration will not take effect when you use the Anime4k engine`
 ## Number of threads
 The number of threads will determine how many engine threads will be opened when the software processes multiple files.
