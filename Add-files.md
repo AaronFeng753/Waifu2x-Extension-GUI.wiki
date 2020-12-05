@@ -1,3 +1,4 @@
+### ⚠⚠⚠Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.⚠⚠⚠
 ## You can add files and folders to the software's file list in two ways:
 ### 1. Drag and drop files (or folders)
 Drag the file (or folder) into the software window and release the mouse key.
