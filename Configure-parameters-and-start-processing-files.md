@@ -1,3 +1,4 @@
+### ⚠⚠⚠Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.⚠⚠⚠
 ## Configure `Scale ratio` and `Denoise level`
 Scale ratio: The maximum Scale ratio depends on the size of your PC's RAM and VRAM. If the Scale ratio exceeds the value that your PC configuration can withstand, the software will crash.
 
