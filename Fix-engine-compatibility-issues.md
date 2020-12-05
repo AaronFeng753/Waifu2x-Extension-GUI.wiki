@@ -1,3 +1,4 @@
+### ⚠⚠⚠Currently the English Wiki is roughly translated from Chinese Wiki using Google Translate. I will fix those errors later.⚠⚠⚠
 ## 1. NCNN-Vulkan series engine
 First, try to update your graphics card driver, please check the specific update method. After updating the graphics card driver, open the graphics card driver and check whether the current driver supports vulkan (that is, whether you can view vulkan Driver version and vulkan API version).
 
