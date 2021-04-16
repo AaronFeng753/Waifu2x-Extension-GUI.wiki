@@ -1,3 +1,7 @@
+# 本Wiki已经很长时间没更新, 如果您不理解一个选项或按钮的作用是什么, 您可以将鼠标指针悬浮在上面, 就会弹出提示.
+# This Wiki has not been updated for a long time. If you don't understand what an option or button does, you can hover the mouse cursor on it and a tooltip will pop up.
+
+---
 ### 欢迎阅读 Waifu2x-Extension-GUI 使用说明！
 
 ### [➡📖中文版 Wiki⬅](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E4%B8%AD%E6%96%87%E7%9B%AE%E5%BD%95)
