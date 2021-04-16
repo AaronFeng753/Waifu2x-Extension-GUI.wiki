@@ -1,5 +1,5 @@
-# 本Wiki已经很长时间没更新, 如果您不理解一个选项或按钮的作用是什么, 您可以将鼠标指针悬浮在上面, 就会弹出提示.
-# This Wiki has not been updated for a long time. If you don't understand what an option or button does, you can hover the mouse cursor on it and a tooltip will pop up.
+# 本Wiki已经很长时间没更新, 如果您不理解一个选项或按钮的作用是什么, 您可以将鼠标指针悬浮在上面, 就会弹出提示.(大多数UI部件都带有提示, 但不是全部)
+# This Wiki has not been updated for a long time. If you don't understand what an option or button does, you can hover the mouse cursor on it and a tooltip will pop up.(Most widgets have tooltips, but not all)
 
 ---
 ### 欢迎阅读 Waifu2x-Extension-GUI 使用说明！
